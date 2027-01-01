@@ -1,5 +1,5 @@
-const CACHE = 'appli-muscu-1gmvpij';
-const FICHIERS = ["./","manifest.webmanifest","icone.svg","icone-180.png","icone-192.png","icone-512.png","assets/index-CgZpV9ym.js","assets/index-HcWNp8Gx.css","assets/saira-C4UfZ0g6.woff2"];
+const CACHE = 'appli-muscu-qnn81d';
+const FICHIERS = ["./","manifest.webmanifest","icone.svg","icone-180.png","icone-192.png","icone-512.png","assets/index-CXQ5KdZD.js","assets/index-D1EaQd4T.css","assets/saira-C4UfZ0g6.woff2"];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FICHIERS.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys()
   .then((k) => Promise.all(k.filter((x) => x.startsWith('appli-muscu-') && x !== CACHE).map((x) => caches.delete(x))))
